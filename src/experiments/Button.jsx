@@ -1,7 +1,7 @@
 export function MyButtton() {
-    return(
-        <button>Click to test</button>
-    )
+  function handleClick() {
+    alert("You clicked me");
+  }
+
+  return <button onClick={handleClick}>Click to test</button>;
 }
-
-
